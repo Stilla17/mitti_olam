@@ -3,14 +3,14 @@
  * O'rnatish: google-apps-script/README.md
  */
 
-const HEADERS = ['№', 'Sana va vaqt', 'Ism-familiya', 'Farzand yoshi', 'Telefon', 'Tuman', 'Holat', 'Izoh'];
+const HEADERS = ['№', 'Sana va vaqt', 'Ism-familiya', 'Farzand yoşi', 'Telefon', 'Tuman', 'Holat', 'Izoh'];
 const COLUMN_WIDTHS = [50, 150, 220, 110, 170, 180, 170, 280];
 const AGES = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12+'];
 
 // Holat ustuni: [qiymat, fon rangi, matn rangi]
 const STATUSES = [
   ['Yangi', '#fff1c7', '#8a6100'],
-  ["Qo'ng'iroq qilindi", '#dcf1ff', '#0b5c99'],
+  ['Qónǵiroq qilindi', '#dcf1ff', '#0b5c99'],
   ['Sotib oldi', '#d4f6ec', '#11734f'],
   ['Rad etdi', '#ffe1dc', '#a32631'],
 ];
@@ -26,7 +26,7 @@ const COLORS = {
 function onOpen() {
   SpreadsheetApp.getUi()
     .createMenu('📚 Mitti Olam')
-    .addItem('Jadvalni bezash', 'setupSheet')
+    .addItem('Jadvalni bezaş', 'setupSheet')
     .addToUi();
 }
 

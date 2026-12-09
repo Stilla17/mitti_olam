@@ -18,9 +18,9 @@ const EMPTY: Fields = { name: '', age: '', phone: '', district: '' }
 function validate(f: Fields): Errors {
   const errors: Errors = {}
   if (f.name.trim().length < 3) errors.name = 'Ism va familiyangizni kiriting'
-  if (!f.age) errors.age = 'Farzandingiz yoshini tanlang'
-  if (f.phone.length !== 9) errors.phone = "Raqamni to'liq kiriting, masalan: 90 123 45 67"
-  if (f.district.trim().length < 2) errors.district = 'Qaysi tumanda yashashingizni yozing'
+  if (!f.age) errors.age = 'Farzandingiz yoşini tanlang'
+  if (f.phone.length !== 9) errors.phone = 'Raqamni tóliq kiriting, masalan: 90 123 45 67'
+  if (f.district.trim().length < 2) errors.district = 'Qaysi tumanda yaşaşingizni yozing'
   return errors
 }
 
@@ -179,7 +179,7 @@ function LeadForm() {
       <fieldset aria-describedby={errorFor('age') ? 'age-error' : undefined}>
         <legend className="flex items-center gap-2 font-display text-lg font-extrabold">
           <NumberBadge n={2} color="bg-sun" />
-          Farzandingiz necha yoshda?
+          Farzandingiz neça yoşda?
         </legend>
         <div className="mt-2.5 grid grid-cols-6 gap-2">
           {AGES.map((age) => (
@@ -232,7 +232,7 @@ function LeadForm() {
       </Field>
 
       {/* 4. Tuman */}
-      <Field n={4} color="bg-sky" label="Qaysi tumanda yashaysiz?" htmlFor="district" error={errorFor('district')}>
+      <Field n={4} color="bg-sky" label="Qaysi tumanda yaşaysiz?" htmlFor="district" error={errorFor('district')}>
         <input
           id="district"
           name="district"
@@ -241,7 +241,7 @@ function LeadForm() {
           autoCapitalize="words"
           enterKeyHint="send"
           maxLength={80}
-          placeholder="Masalan: Chilonzor tumani"
+          placeholder="Masalan: Çilonzor tumani"
           value={fields.district}
           onChange={(e) => set('district', e.target.value)}
           onBlur={() => touch('district')}

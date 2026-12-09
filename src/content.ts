@@ -1,14 +1,14 @@
 // Sahifadagi barcha matnlar shu yerda. Matnni o'zgartirish uchun faqat shu faylni tahrirlang.
 
 export const form = {
-  kicker: 'Mitti Olam nashriyoti',
+  kicker: 'Mitti Olam naşriyoti',
   title: 'Farzandingizga mos kitobni birga tanlaymiz!',
-  text: "Ma'lumotlaringizni qoldiring — tez orada siz bilan bog'lanamiz.",
-  submit: 'Ariza yuborish',
+  text: 'Maʼlumotlaringizni qoldiring — tez orada siz bilan boǵlanamiz.',
+  submit: 'Ariza yuboriş',
   sending: 'Yuborilmoqda...',
-  privacy: "Ma'lumotlaringiz faqat siz bilan bog'lanish uchun ishlatiladi.",
+  privacy: 'Maʼlumotlaringiz faqat siz bilan boǵlaniş uçun işlatiladi.',
   successTitle: 'Rahmat! Arizangiz qabul qilindi',
-  successText: "Tez orada siz bilan bog'lanamiz. Telefoningiz yoningizda bo'lsin!",
-  successAgain: 'Yana ariza yuborish',
-  error: "Xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
+  successText: 'Tez orada siz bilan boǵlanamiz. Telefoningiz yoningizda bólsin!',
+  successAgain: 'Yana ariza yuboriş',
+  error: 'Xatolik yuz berdi. Iltimos, qaytadan urinib kóring.',
 }
